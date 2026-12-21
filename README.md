@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-👨‍💻 Data Analytics Developer at Dakota Analytics in Calgary, where I help turn messy data into something people can actually use.
+👨‍💻 Forward Deployed Engineer at Dakota Analytics in Calgary, where I help turn messy data into something people can actually use.
 
 🎓 I have a Master's in Data Science and Analytics from the University of Calgary and a background in Computer Science and Engineering, with a keen interest in AI and ML.
 
