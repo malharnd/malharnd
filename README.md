@@ -16,14 +16,16 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🎓 Currently pursuing a Master's in Data Science and Analytics at the University of Calgary. I have a background in Computer Science and Engineering, with a keen interest in AI and ML.
+👨‍💻 Data Analytics Developer at Dakota Analytics in Calgary, where I help turn messy data into something people can actually use.
+
+🎓 I have a Master's in Data Science and Analytics from the University of Calgary and a background in Computer Science and Engineering, with a keen interest in AI and ML.
 
 What drives me:
-- 🤖💬 Currently exploring Language Models (LLMs) and their boundless potential.
-- 🔍 Interested in AI and ML, practised through diverse projects and research initiatives.
-- 🔒 Working towards the ethical implications of AI.
+- 🤖💬 Currently exploring Language Models (LLMs), AI agents and their boundless potential.
+- 🔍 Interested in where data, AI and ML meet, at work and in my own side projects.
+- 🔒 Mindful of the ethical implications of AI.
 - 🌟 Contributing to a diverse range of projects and eager to learn.
-- 🚀 On the lookout for opportunities to expand my skills.
+- 🚀 Always on the lookout for ways to expand my skills.
 
 ---
 
@@ -32,7 +34,7 @@ What drives me:
 <p align="left">
 <a href="mailto:malhar.dhawle@gmail.com?subject=Hello%20Malhar"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/malhar-dhawle/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.malhardhawle.co/"><img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://malhardhawle.com/"><img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=About.me&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
 
 </p>
 
@@ -50,6 +52,7 @@ What drives me:
 
 - 🏃 Out for a run.
 - ⛰️ Exploring the mountains.
+- ☕ Café-hopping around the city.
 - 📚 Lost in the pages of a good book.
 - Currently Reading: "Thinking, Fast and Slow" by Daniel Kahneman
 
@@ -65,7 +68,11 @@ What drives me:
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
 
 #### Tools & Platforms
-[![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)]([https://code.visualstudio.com/](https://aws.amazon.com/))
+[![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
+[![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)](https://www.databricks.com/)
+[![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)](https://www.getdbt.com/)
+[![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)](https://www.terraform.io/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![VSCode](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)](https://code.visualstudio.com/)
 [![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)](https://azure.microsoft.com/en-us/services/devops/)
 [![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
