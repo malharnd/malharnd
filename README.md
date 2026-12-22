@@ -1,7 +1,7 @@
 ### Hi there 👋 I'm Malhar!
 <img align="right" alt="GIF" height="200px" src="https://media0.giphy.com/media/XiQ4DDJju72cQ16dbt/giphy.webp?cid=ecf05e47fkfo4rpkkuzha8dwzajbucuixjfxb1ld7r4huu8h&ep=v1_gifs_search&rid=giphy.webp&ct=s" />
 
-👨‍💻 Forward Deployed Engineer at Dakota Analytics in Calgary, where I help turn messy data into something people can actually use.
+👨‍💻 Forward Deployed Engineer (AI) at Dakota Analytics in Calgary, where I help turn messy data into something people can actually use.
 
 🎓 I have a Master's in Data Science and Analytics from the University of Calgary and a background in Computer Science and Engineering, with a keen interest in AI and ML.
 
