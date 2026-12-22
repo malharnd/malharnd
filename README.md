@@ -1,16 +1,16 @@
 ### Hi there 👋 I'm Malhar!
 <img align="right" alt="GIF" height="200px" src="https://media0.giphy.com/media/XiQ4DDJju72cQ16dbt/giphy.webp?cid=ecf05e47fkfo4rpkkuzha8dwzajbucuixjfxb1ld7r4huu8h&ep=v1_gifs_search&rid=giphy.webp&ct=s" />
 
-👨‍💻 Forward Deployed Engineer (AI) at Dakota Analytics in Calgary, where I help turn messy data into something people can actually use.
+👨‍💻 Forward Deployed Engineer (AI) at Dakota Analytics in Calgary. I work with clients and engineering teams to turn business problems into AI and data solutions people can actually use.
 
-🎓 I have a Master's in Data Science and Analytics from the University of Calgary and a background in Computer Science and Engineering, with a keen interest in AI and ML.
+🎓 I got here through data analytics and data engineering, with a Master's in Data Science and Analytics from the University of Calgary and a background in Computer Science and Engineering.
 
 What drives me:
-- 🤖💬 Currently exploring Language Models (LLMs), AI agents and their boundless potential.
-- 🔍 Interested in where data, AI and ML meet, at work and in my own side projects.
-- 🔒 Mindful of the ethical implications of AI.
-- 🌟 Contributing to a diverse range of projects and eager to learn.
-- 🚀 Always on the lookout for ways to expand my skills.
+- 🤖💬 Building with Language Models (LLMs) and AI agents, and finding where they really help.
+- 🤝 Understanding the problem first, then building the solution.
+- 🧱 Getting the data right, because good AI starts with good data.
+- 🔒 Staying mindful of the ethical implications of AI.
+- 🚀 Always learning something new, at work and in my own side projects.
 
 ---
 
